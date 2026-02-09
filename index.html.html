@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宿泊者専用レンタカー予約フォーム</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+        
+        .button-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .lang-button {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 15px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+            min-height: 120px;
+        }
+        
+        .lang-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+        
+        .lang-button:active {
+            transform: translateY(-2px);
+        }
+        
+        .flag {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        
+        .lang-name {
+            font-size: 16px;
+            margin-top: 5px;
+            opacity: 0.9;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #999;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .button-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .lang-button {
+                padding: 25px 20px;
+                min-height: 100px;
+            }
+            
+            .flag {
+                font-size: 35px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 25px 15px;
+            }
+            
+            h1 {
+                font-size: 20px;
+            }
+            
+            .subtitle {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 宿泊者専用レンタカー予約フォーム</h1>
+        <p class="subtitle">ご希望の言語を選択してください / Please select your language</p>
+        
+        <div class="button-grid">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSezXDGbPqH9oCI6hRjX_Pug4DjTo5Mq9ztqYpu0QvglRAkqKg/viewform?usp=publish-editor" class="lang-button" target="_blank">
+                <div class="flag">🇯🇵</div>
+                <div>日本語</div>
+                <div class="lang-name">Japanese</div>
+            </a>
+            
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSd2gU43BXnPhtxBZm0iPwN51iu7xFKCGztoIpXadE4HRYhzVQ/viewform?usp=publish-editor" class="lang-button" target="_blank">
+                <div class="flag">🇺🇸</div>
+                <div>English</div>
+                <div class="lang-name">英語</div>
+            </a>
+            
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfjfg1jw5dh6kCviZgrQrWBRcr_HYmkVEMiEBYJ0RkW4cObbQ/viewform?usp=publish-editor" class="lang-button" target="_blank">
+                <div class="flag">🇹🇼</div>
+                <div>繁體中文</div>
+                <div class="lang-name">Traditional Chinese</div>
+            </a>
+            
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeBiz1HB4jWGKR46lebzCDg2oqrgBV_fQ3wxjLfBOrDoocSCw/viewform?usp=publish-editor" class="lang-button" target="_blank">
+                <div class="flag">🇰🇷</div>
+                <div>한국어</div>
+                <div class="lang-name">Korean</div>
+            </a>
+        </div>
+        
+        <div class="footer">
+            ご不明な点がございましたら、ホテルのフロントまでお問い合わせください
+        </div>
+    </div>
+</body>
+</html>
